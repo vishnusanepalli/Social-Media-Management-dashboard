@@ -26,4 +26,4 @@ This project is a Power BI dashboard that analyzes social media performance acro
 
 ## Dashboard Preview
 
-![Dashboard](Screenshot%202026-07-10%20001816.png)
+Screenshot 2026-07-10 091816.png
