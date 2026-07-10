@@ -19,11 +19,10 @@ This project is a Power BI dashboard that analyzes social media performance acro
 - GitHub
 
 ## Files
-
 - dashboard2.pbix
 - SocialMedia.xlsx
-- Screenshot 2026-07-10 001816.png
+- db2.png
 
 ## Dashboard Preview
 
-![Dashboard](Screenshot%202026-07-10%20001816.png)
+![Dashboard](db2.png)
