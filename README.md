@@ -23,6 +23,4 @@ This project is a Power BI dashboard that analyzes social media performance acro
 - SocialMediaDataset.xlsx
 - dashboard.png
 
-## Dashboard Preview
 
-![Dashboard](dashboard.png)
